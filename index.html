@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Govarshan J — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Govarshan J</h1>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-left">
+        <h2>Hi, I'm <span class="name">Govarshan J</span></h2>
+        <p class="tagline">Data Science student • Passionate about analytics, AI & web</p>
+        <p class="cta-row">
+          <a class="btn" href="#projects">See Projects</a>
+          <a class="btn ghost" href="#contact">Contact Me</a>
+        </p>
+      </div>
+      <div class="hero-right">
+        <div class="profile-wrap">
+          <!-- Image here -->
+          <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/FHYBmf5c/GO-PHOTO.jpg' border='0' alt='GO-PHOTO' width='200px' /></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container card">
+      <h3>About Me</h3>
+      <p>
+        I’m Govarshan from Palani. Currently pursuing 2nd Year
+        B.Sc Data Science at Vidyasagar College of Arts and Science, Udumalpet.With a strong passion for data analytics, artificial intelligence, and web development, I enjoy exploring how data can be used to solve real-world problems.
+
+        Over the past year, I've built hands-on experience through academic projects and self-learning, where I’ve worked on data visualization, predictive modeling, and personal web development. I’m particularly interested in how machine learning and AI are transforming industries, and I’m constantly learning new tools and technologies in Python, Excel, and front-end development.
+
+        Beyond academics, I’m a curious learner who enjoys working on meaningful projects, collaborating with others, and challenging myself to grow both technically and creatively.
+      </p>
+    </section>
+
+    <section id="education" class="container card">
+      <h3>Education</h3>
+      <div class="edu">
+        <h4>Vidyasagar College of Arts and Science, Udumalpet</h4>
+        <p>B.Sc Data Science </p>
+      </div>
+    </section>
+
+    <section id="projects" class="container card">
+      <h3>Projects</h3>
+      <ul class="projects-list">
+        <li>
+          <strong>Portfolio Website</strong> — Personal website built with HTML,
+          CSS & JavaScript.
+        </li>
+        <li>
+          <strong>Data Analysis Project</strong> — Datasets analyzed and
+          visualized using Python & Excel.
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact" class="container card">
+      <h3>Contact Me</h3>
+      <form id="contactForm" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <div class="form-row form-actions">
+          <button class="btn" type="submit">Send</button>
+          <button class="btn ghost" type="reset">Reset</button>
+        </div>
+        <p id="formMsg" class="form-msg" aria-live="polite"></p>
+      </form>
+
+      <div class="contact-info">
+        <p>Email: <a href="mailto:jgovarshan@gmail.com">jgovarshan@gmail.com</a></p>
+        <p>Phone: <a href="tel:+916369891957">+91 6369891957</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 Govarshan | Start where you are. Use what you have. Do what you can </small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
